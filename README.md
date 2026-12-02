@@ -14,7 +14,7 @@
 | [article-editor](.agents/skills/article-editor/SKILL.md)<br>以编辑部式流程改进中文文章：诊断和访谈、确认编辑简报、按授权改写，并从读者角度检查成稿。 | 请在当前项目执行：`npx degit jiezhengj/Share-My-Skills/.agents/skills/article-editor .agents/skills/article-editor` |
 | [article-structure](.agents/skills/article-structure/SKILL.md)<br>逐段审查语义边界，整理段落、标题和内容层级，同时保留正文文字与顺序。 | 请在当前项目执行：`npx degit jiezhengj/Share-My-Skills/.agents/skills/article-structure .agents/skills/article-structure` |
 | [cn-natural-writing-editor](.agents/skills/cn-natural-writing-editor/SKILL.md)<br>支持中文文章的写前规划、写作、诊断、授权改写和冷读，关注证据、作者声音与读者理解。 | 请在当前项目执行：`npx degit jiezhengj/Share-My-Skills/.agents/skills/cn-natural-writing-editor .agents/skills/cn-natural-writing-editor` |
-| [agent-cli-delegation](.agents/skills/agent-cli-delegation/SKILL.md)<br>在用户明确要求时，将任务交给已安装的外部编码 Agent CLI，支持按要求随机选择 CLI、精确会话续接与模型选择，并提供评审、进度观察和故障恢复的调用经验。 | 请在当前项目执行：`npx degit jiezhengj/Share-My-Skills/.agents/skills/agent-cli-delegation .agents/skills/agent-cli-delegation` |
+| [agent-cli-delegation](.agents/skills/agent-cli-delegation/SKILL.md)<br>在用户明确要求时，把任务交给本机已安装并配置好的外部编码 Agent CLI（如 agy、OpenCode、Pi），支持按要求随机选择 CLI、精确会话续接与模型指定，并提供评审、进度观察和故障恢复的调用经验；不负责安装或登录 CLI。 | 请在当前项目执行：`npx degit jiezhengj/Share-My-Skills/.agents/skills/agent-cli-delegation .agents/skills/agent-cli-delegation` |
 
 Agent 对技能目录的发现和配置方式因产品而异。安装后，技能规则与限制见对应目录中的 `SKILL.md`。
 
@@ -34,4 +34,4 @@ Agent 对技能目录的发现和配置方式因产品而异。安装后，技�
 
 # 修改与验证
 
-技能的适用条件、流程和限制以对应目录中的 `SKILL.md` 为准。修改技能时，请检查同目录中的参考资料、脚本和相对链接是否仍与规则一致。各技能的校验方式不同；如需验证，请查看该技能的 `SKILL.md` 与其测试。
+技能的适用条件、流程和限制以对应目录中的 `SKILL.md` 为准。修改技能时，请检查同目录中的参考资料、脚本和相对链接是否仍与规则一致。各技能的校验方式不同；如需验证，请查看该技能的 `SKILL.md`、`references/` 中的说明，以及目录中确有提供的 `scripts/` 脚本。

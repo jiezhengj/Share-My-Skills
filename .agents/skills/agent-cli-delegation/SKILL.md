@@ -1,6 +1,6 @@
 ---
 name: agent-cli-delegation
-description: "Use only when the user explicitly asks the calling Agent to delegate a bounded task to an installed external coding agent through a controllable CLI mode, such as agy, cmdc, OpenCode, or pi."
+description: "Use only when the user explicitly asks the calling Agent to delegate a bounded task to an installed external coding agent through a controllable CLI mode, such as agy, OpenCode, or pi."
 ---
 
 # 使用定位
